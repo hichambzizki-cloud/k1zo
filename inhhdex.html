@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>K1ZO7 Social Links</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+  }
+
+  body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(-45deg, #0f172a, #1e293b, #2563eb, #38bdf8);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color: #fff;
+  }
+
+  @keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+  }
+
+  .container {
+    background-color: rgba(31, 41, 55, 0.9);
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+    width: 350px;
+    transition: transform 0.3s ease;
+  }
+
+  .container:hover {
+    transform: translateY(-10px);
+  }
+
+  .profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #38bdf8;
+    margin-bottom: 15px;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+  }
+
+  .profile-pic:hover {
+    transform: scale(1.1) rotate(10deg);
+    box-shadow: 0 0 20px #38bdf8;
+  }
+
+  .username {
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 25px;
+  }
+
+  .username img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .social-icons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .social-icons a {
+    width: 70px;
+    height: 70px;
+    border-radius: 20px;
+    background-color: #0f172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+    text-decoration: none;
+  }
+
+  .social-icons a:hover {
+    transform: scale(1.3) rotate(-10deg);
+    background-color: #2563eb;
+  }
+
+  .social-icons img {
+    width: 50%;
+    height: 50%;
+    transition: transform 0.3s ease;
+  }
+
+  .label {
+    margin-top: 8px;
+    font-size: 12px;
+    color: #94a3b8;
+    transition: color 0.3s ease;
+  }
+
+  .label:hover {
+    color: #38bdf8;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <!-- صورة البروفايل -->
+  <img src="c:\Users\Hxm\Downloads\5914d27823b4b462a217447e0d313024.jpg" alt="K1ZO7" class="profile-pic">
+
+  <!-- الاسم مع Verified -->
+  <div class="username">
+    k1zo_77
+    <img src="c:\Users\Hxm\Downloads\—Pngtree—3d blue verified checkmark badge_23372140.png" alt="Verified">
+  </div>
+
+  <!-- أيقونات الشبكات الاجتماعية -->
+  <div class="social-icons">
+
+    <!-- Spotify -->
+    <div class="item">
+      <a href="https://open.spotify.com/playlist/06ESb5btuANONZGhCw161I?si=7Zn3BSNpTX-wUbT_H66CSQ" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111624.png" alt="Spotify">
+      </a>
+      <div class="label">Spotify</div>
+    </div>
+
+    <!-- Instagram شخصي -->
+    <div class="item">
+      <a href="https://www.instagram.com/k1zo_7" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+      </a>
+      <div class="label">Instagram</div>
+    </div>
+
+    <!-- Instagram رسمي -->
+    <div class="item">
+      <a href="https://www.instagram.com/hi_cham_bz_" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+      </a>
+      <div class="label">Official IG</div>
+    </div>
+
+    <!-- TikTok -->
+    <div class="item">
+      <a href="https://www.tiktok.com/@k1zo_7" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/3046/3046129.png" alt="TikTok">
+      </a>
+      <div class="label">TikTok</div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
